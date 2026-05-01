@@ -1,0 +1,49 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+envjarvis/
+.venv/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+engine/hf_token.txt
+engine/cookies.json
+
+# Local databases and app data
+*.db
+*.sqlite
+*.sqlite3
+contacts.csv
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+*.seed
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+build/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+jarvis.pptx
+jarvis[1].pptx
+jarvis[1][1].pptx

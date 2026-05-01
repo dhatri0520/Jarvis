@@ -1,0 +1,12 @@
+eel
+playsound
+PyAudio
+PyAutoGUI
+pyttsx3
+SpeechRecognition
+pywhatkit
+pvporcupine
+hugchat
+huggingface_hub
+python-dotenv
+requests
